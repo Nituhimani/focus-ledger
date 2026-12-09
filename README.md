@@ -38,17 +38,31 @@ After 15 continuous minutes in Social or Entertainment, a notification asks whet
 
 ## The report
 
-Click the extension icon to open today’s report. Pick another date at the top.
+Click the extension icon to open today’s report. Pick another date at the top. The shots below are one real day, top to bottom.
 
-![Focus Ledger daily report](docs/daily-report.jpg)
+### Today at a glance
 
-- **Today at a glance** — total browser time, productive time, and distraction time.
-- **Where your time went** — a bar for each category.
-- **Hour by hour** — a stacked chart of the day.
-- **Distraction stretches** — Social and Entertainment runs of 5 minutes or more, with the sites that filled them.
-- **Coach** — checks the day against your targets and names the biggest sink, the longest slip, and the hour you drift most.
-- **Top sites and videos** — the 15 longest items. Change a site’s category in the dropdown; the new label applies from then on. YouTube and LinkedIn stay on their built-in rules.
-- **Last 7 days** — productive, distraction, and total time for each stored day.
+Browser time, productive time, and distraction time, then a bar for each category.
+
+![Today at a glance and category bars](docs/2.png)
+
+### Hour by hour
+
+A stacked chart of the day, then every Social or Entertainment stretch of 5 minutes or more and the sites that filled it.
+
+![Hour by hour and distraction stretches](docs/1.png)
+
+### Coach
+
+Checks the day against your targets and names the biggest sink, the longest slip, and the hour you drift most.
+
+![Coach notes and the start of top sites](docs/3.png)
+
+### Top sites and the last 7 days
+
+The longest sites and videos. Change a site’s category in the dropdown; the new label applies from then on. YouTube and LinkedIn stay on their built-in rules. Under that, the last 7 stored days show productive, distraction, and total time.
+
+![Top sites and the last 7 days](docs/4.png)
 
 Default targets, in [`report.js`](report.js):
 
