@@ -40,6 +40,8 @@ After 15 continuous minutes in Social or Entertainment, a notification asks whet
 
 Click the extension icon to open today’s report. Pick another date at the top.
 
+![Focus Ledger daily report](docs/daily-report.jpg)
+
 - **Today at a glance** — total browser time, productive time, and distraction time.
 - **Where your time went** — a bar for each category.
 - **Hour by hour** — a stacked chart of the day.
